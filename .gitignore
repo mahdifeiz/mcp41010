@@ -1,0 +1,29 @@
+# Keil MDK build output
+examples/*/MDK-ARM/*/
+examples/*/MDK-ARM/*.uvguix.*
+examples/*/MDK-ARM/*.uvoptx
+examples/*/MDK-ARM/*.scvd
+examples/*/MDK-ARM/build_log.txt
+examples/*/MDK-ARM/Listings/
+examples/*/MDK-ARM/Objects/
+*.bak
+*.dep
+*.lst
+*.map
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.elf
+*.crf
+*.iex
+*.lnp
+*.sct.bak
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.tmp

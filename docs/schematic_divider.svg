@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="460" height="270" fill="#ffffff"/>
+
+  <!-- 3.3V supply -->
+  <circle cx="170" cy="28" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="184" y="33" fill="#1f2933">3.3V</text>
+  <path d="M170 33 V58" fill="none" stroke="#1f2933" stroke-width="2"/>
+
+  <!-- resistor A-B -->
+  <rect x="155" y="58" width="30" height="130" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="195" y="72" fill="#1f2933">A (pin 5)</text>
+  <text x="195" y="182" fill="#1f2933">B (pin 7)</text>
+
+  <!-- GND -->
+  <path d="M170 188 V220" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M150 220 H190" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M158 226 H182" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M166 232 H174" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <text x="198" y="228" fill="#1f2933">GND</text>
+
+  <!-- wiper PW -> VOUT -->
+  <polygon points="185,123 197,117 197,129" fill="#1f2933"/>
+  <path d="M197 123 H300" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <text x="214" y="114" fill="#1f2933">PW (pin 6)</text>
+  <circle cx="304" cy="123" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="316" y="127" fill="#1f2933">VOUT</text>
+
+  <!-- caption -->
+  <text x="230" y="256" text-anchor="middle" fill="#52606d">50 percent (value 128): R(PW-B) = 5k ohm, VOUT = 1.65 V</text>
+</svg>
